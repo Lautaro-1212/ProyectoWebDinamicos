@@ -48,7 +48,7 @@ export function redibujar(productos){
         fila.appendChild(crearColumna(producto.id));
         fila.appendChild(crearColumna(producto.codigo));
         fila.appendChild(crearColumna(producto.nombre));
-        fila.appendChild(crearColumna(producto.precio + "$"));
+        fila.appendChild(crearColumna("$" + producto.precio));
         fila.appendChild(crearColumna(producto.stock));
         fila.appendChild(crearBotones(producto));
 

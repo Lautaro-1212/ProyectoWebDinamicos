@@ -1,4 +1,4 @@
-export default class Producto{
+ export default class Producto{
     static listaProductos = [];
     static id = 1;
 
