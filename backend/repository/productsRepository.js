@@ -56,7 +56,7 @@ export function create(product) {
 
 export function updateById(id, product) {
     const resultado = db.prepare(`
-        UPDATE produc
+        UPDATE product
         SET code = ?, name = ?, price = ?, stock = ?
         WHERE id = ?
     `).run(
